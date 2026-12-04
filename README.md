@@ -26,6 +26,15 @@ hl.config({
     invisible = true,
   },
 })
+
+-- Shell panels are overlays too. Hyprland draws a lower order last, so
+-- this keeps the arrow above Wi-Fi, calendar, battery, and the lock screen.
+hl.layer_rule({
+  name = "worms-cursor-top",
+  match = { namespace = "^otlet-worms-cursor$" },
+  order = -5,
+  above_lock = true,
+})
 ```
 
 ```sh

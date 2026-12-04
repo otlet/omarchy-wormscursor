@@ -22,7 +22,7 @@ wheels = [
 
 [[package]]
 name = "otlet-worms-cursor"
-version = "1.0.2"
+version = "1.0.3"
 source = { virtual = "." }
 
 [package.optional-dependencies]
